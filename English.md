@@ -1,0 +1,1 @@
+* [idiom and vocabulary](https://github.com/hyoungx/KB/wiki/idiom-and-vocabulary)
