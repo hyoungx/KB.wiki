@@ -8,7 +8,7 @@
         * go on vacation, go on a vacation 모두 가능.
         * on vacation 은 형용사
         * on a vacation 에서 명사로 쓰임. 
- 
+
 * ### win hands down
     * 낙승하다, 손놓고 이기다.
     * He won the election hands down
