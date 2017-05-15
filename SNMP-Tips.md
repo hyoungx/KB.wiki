@@ -14,6 +14,8 @@ cisco의 경우 장비에 설정한 community로 query 하면 default vlan에 �
 장비에 설정된 각각의 vlan에 대해서 반복하여 `dot1dTpFdbAddress`를 수집할 수 밖에 없다.
 
 vlan을 수집할 수 있는 여러 OID가 있지만 아래 두가지가 유용하다. (모두 사설 MIB)   
+`BRIDGE-MIB`파일의 `dot1dBasePortIfIndex : .1.3.6.1.2.1.17.1.4.1.2`를 이용하면 index를 수집할 수 있으나   
+이 값마저도 @vlan-id 를 명시해야 수집이 가능하므로 이 경우에는 사용할 수 없다.
 * `vtpVlanTable : .1.3.6.1.4.1.9.9.46.1.3.1`
     * MIB파일 : `CISCO-VTP-MIB`
     * vstp 에 관련된 정보를 확인할 수 있는 OID. (vlan name, mtu, vlan type 등)
